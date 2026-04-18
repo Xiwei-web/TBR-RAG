@@ -1,0 +1,11 @@
+evaluation:
+  samples_key: test_samples
+  use_retrieval: true
+  retrieval_query_type: image
+  top_k: 3
+  adapter_path: ""
+  thought_instruction: "Reason about the hidden clinical concepts before retrieval."
+  generation_kwargs:
+    max_new_tokens: 128
+    temperature: 0.0
+    do_sample: false

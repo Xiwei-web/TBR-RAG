@@ -1,0 +1,22 @@
+training:
+  model_name_or_path: ""
+  output_dir: outputs/checkpoints/dpo
+  max_length: 2048
+  learning_rate: 1.0e-5
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 8
+  num_train_epochs: 1
+  logging_steps: 10
+  save_steps: 100
+  save_every_epoch: 1
+  beta: 0.1
+  weight_decay: 0.0
+  lora:
+    r: 16
+    alpha: 32
+    dropout: 0.05
+    target_modules:
+      - q_proj
+      - v_proj
+    bias: none
+    task_type: CAUSAL_LM

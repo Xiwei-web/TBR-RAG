@@ -1,0 +1,8 @@
+thought:
+  num_samples: 5
+  direct_prompt: "Please reason step by step to identify the relevant knowledge that may be involved."
+  answer_prompt: "The answer is:"
+  use_deterministic_scoring: true
+  sampling_temperature: 0.2
+  sampling_top_p: 0.9
+  max_new_tokens: 256

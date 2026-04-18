@@ -1,0 +1,5 @@
+retrieval:
+  top_k: 5
+  visual_query_type: image
+  thought_query_type: thought
+  min_doc_score: 0.0

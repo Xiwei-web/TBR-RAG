@@ -1,0 +1,24 @@
+data:
+  train_samples: data/processed/train/samples.jsonl
+  val_samples: data/processed/val/samples.jsonl
+  test_samples: data/processed/test/samples.jsonl
+  visual_retrieval_records: outputs/retrieval/visual_alignment_records.jsonl
+  thought_records: outputs/thoughts/train_thoughts.jsonl
+  visual_pairs: outputs/preferences/visual_alignment.jsonl
+  thought_pairs: outputs/preferences/thought_guidance.jsonl
+  utility_pairs: outputs/preferences/retrieval_utility.jsonl
+  mixed_pairs: outputs/preferences/mixed_pairs.jsonl
+  mixed_summary: outputs/preferences/mixed_summary.jsonl
+  dpo_export: outputs/preferences/dpo_train.jsonl
+
+mixing:
+  strategy: round_robin
+  seed: 42
+  visual_alignment_weight: 1
+  thought_guidance_weight: 1
+  retrieval_utility_weight: 1
+
+outputs:
+  root: outputs
+  eval_predictions: outputs/eval/predictions.jsonl
+  eval_metrics: outputs/eval/metrics.json
